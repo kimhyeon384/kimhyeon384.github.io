@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>아라왕국 공식 홈페이지</title>
+  <style>
+    body {
+      font-family: "Noto Serif KR", serif;
+      margin: 0;
+      background-color: #fdfdfb;
+      color: #002147;
+      text-align: center;
+    }
+    header {
+      background-color: #f0f4f8;
+      padding: 20px;
+      border-bottom: 4px solid #002147;
+    }
+    header img {
+      max-height: 120px;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin: 10px 0;
+      color: #002147;
+    }
+    .symbol {
+      margin: 30px 0;
+    }
+    .symbol img {
+      max-height: 200px;
+    }
+    section {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    section h2 {
+      color: #17458f;
+      border-bottom: 2px solid #17458f;
+      padding-bottom: 5px;
+    }
+    footer {
+      background-color: #002147;
+      color: white;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="flag.jpg" alt="아라국 국기">
+    <h1>아라왕국 (The Kingdom of Ara)</h1>
+    <p>2025년 5월 23일 건국 | 평화를 주된 가치로 삼는 동양식 전제군주제 국가</p>
+  </header>
+
+  <div class="symbol">
+    <img src="symbol.jpg" alt="아라국 상징 문양">
+  </div>
+
+  <section>
+    <h2>국가 개요</h2>
+    <p><b>정식 국명:</b> 아라왕국 (The Kingdom of Ara)</p>
+    <p><b>수도:</b> 청경</p>
+    <p><b>인구:</b> 5명</p>
+    <p><b>면적:</b> 4㎡</p>
+    <p><b>국가 상징 색:</b> 푸른색 계열</p>
+  </section>
+
+  <section>
+    <h2>국가 정신</h2>
+    <p>아라국은 평화를 주된 가치로 삼으며, 전통적 미와 조화를 소중히 여깁니다.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 아라왕국 | All rights reserved.</p>
+  </footer>
+</body>
+</html>
